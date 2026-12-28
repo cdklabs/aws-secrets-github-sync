@@ -3948,9 +3948,9 @@ sax@1.2.1:
   integrity sha512-8I2a3LovHTOpm7NV5yOyO8IHqgVsfK4+UuySrXU8YXkSRX7k6hCV9b3HrkKCr3nMpgj+0bmocaJJWpvp1oc7ZA==
 
 sax@>=0.6.0:
-  version "2.0.0"
-  resolved "https://registry.yarnpkg.com/sax/-/sax-2.0.0.tgz#a5bc6ca34613511262432020da47fcd6b15c494c"
-  integrity sha512-/uNnF3CshqWeVUk22AKAqN8GSYZL0zUX8dO1IB3GaR+cBHQjCMf41GoQWXX0HIKvUK4AxLhcsY6EYxOVxSzIfg==
+  version "2.0.1"
+  resolved "https://registry.yarnpkg.com/sax/-/sax-2.0.1.tgz#cf63b8e0074fedc0384294da399e7f7ee1ae5adf"
+  integrity sha512-3EGFTcmUfMSr5kv7XkRjsSAGgSza416ZQltLa777RtdT3vQeOO9FIisJzqe/u9dE3/MgFUg9uG5j7T+rHnJrvA==
 
 semver@^6.3.0, semver@^6.3.1:
   version "6.3.2"
